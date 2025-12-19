@@ -85,6 +85,4 @@ public class textocomand : MonoBehaviour {
             displayText.text = response.choices[0].message.content;
         }
     }
-
-
 }
