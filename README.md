@@ -1,5 +1,12 @@
 # Procesamiento de texto
 
+- Asignatura: Interfaces Inteligentes
+- Autores:
+  - Himar Edhey Hernández Alonso
+  - Eric Bermúdez Hernández
+
+## Descripción
+
 Esta práctica tiene como objetivo desarrollar un programa que procese texto mediante la llamada a una API de inteligencia artificial que se ejecuta en un ordenador de la ESIT. El programa debe enviar una solicitud HTTP POST a la API con un mensaje de texto y recibir una respuesta que contenga el texto procesado por la IA.
 
 ## Workflow
